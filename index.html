@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Quiz Generator</title>
+</head>
+<body>
+  <h1>Resume → MCQ Quiz</h1>
+
+  <!-- File upload -->
+  <input type="file" id="fileInput" accept="application/pdf"><br><br>
+  <button id="processBtn">Generate Quiz</button>
+
+  <div id="quiz"></div>
+  <div id="result" style="margin-top:20px; font-weight: bold;"></div>
+
+  <!-- PDF.js -->
+  <script src="https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  <!-- Our app logic -->
+  <script src="script.js"></script>
+</body>
+</html>
